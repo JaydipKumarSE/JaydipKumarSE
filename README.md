@@ -1,16 +1,54 @@
-## Hi there 👋
+## Hi there 👋  
+I'm **Jaydip Kumar**
 
-<!--
-**JaydipKumarSE/JaydipKumarSE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Diploma in Computer Engineering from **Government Polytechnic College, Haryana (2024)**  
+💻 Frontend Developer | Web Developer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me  
+I am a passionate web developer who loves building modern, responsive, and user-friendly websites.  
+I enjoy working on real-world projects and continuously improving my skills in frontend and backend development.
+
+---
+
+### 🛠️ Skills & Technologies  
+
+**Frontend**
+- HTML  
+- CSS  
+- JavaScript  
+- React.js  
+
+**Backend**
+- Core PHP  
+- OOP PHP  
+- Laravel  
+
+**Tools**
+- Git  
+- GitHub  
+
+---
+
+### 🌱 Currently Learning  
+- Advanced JavaScript  
+- React.js best practices  
+- Backend optimization using Laravel  
+
+---
+
+### 👯 Looking to Collaborate On  
+- Web development projects  
+- Frontend UI projects  
+- Open source contributions  
+
+---
+
+### 📫 How to Reach Me  
+- GitHub: [https://github.com/JaydipKumarSE](https://github.com/JaydipKumarSE)  
+
+---
+
+### ⚡ Fun Fact  
+I love turning designs into real, working websites 😄  
