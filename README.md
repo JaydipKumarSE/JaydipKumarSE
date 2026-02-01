@@ -11,23 +11,33 @@ I am a passionate web developer who loves building modern, responsive, and user-
 I enjoy working on real-world projects and continuously improving my skills in frontend and backend development.
 
 ---
+## 🛠️ Skills & Technologies  
 
-### 🛠️ Skills & Technologies  
+### 🚀 Frontend  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=light" />
+</p>
 
-**Frontend**
-- HTML  
-- CSS  
-- JavaScript  
-- React.js  
+---
 
-**Backend**
-- Core PHP  
-- OOP PHP  
-- Laravel  
+### 🧠 Backend  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,laravel&theme=light" />
+</p>
 
-**Tools**
-- Git  
-- GitHub  
+---
+
+### ⚙️ Tools  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github&theme=light" />
+</p>
+
+---
+
+### ✨ Skill Animation  
+<p align="left">
+  <img src="https://readme-typing-svg.herokuapp.com?color=36BCF7&size=22&center=false&vCenter=true&width=500&lines=HTML+%7C+CSS+%7C+JavaScript;React.js+Frontend+Developer;PHP+%7C+Laravel+Backend;Git+%7C+GitHub+Tools" />
+</p>
 
 ---
 
